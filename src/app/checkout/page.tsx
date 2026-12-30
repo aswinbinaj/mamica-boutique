@@ -238,7 +238,7 @@ export default function CheckoutPage() {
                   value={form.phone}
                   onChange={(e) => updateField("phone", e.target.value)}
                   className="w-full px-3.5 py-2.5 text-sm border border-[#d9d2c3] focus:outline-none focus:border-[#0b4c25]"
-                  placeholder="07xxx xxxxxx"
+                  placeholder="Enter your contact number"
                 />
                 {errors.phone && <p className="mt-1 text-xs text-red-700">{errors.phone}</p>}
               </div>

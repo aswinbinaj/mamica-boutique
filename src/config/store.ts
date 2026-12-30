@@ -27,8 +27,9 @@ export const STORE_CONFIG = {
   locale: "en-GB",
   contact: {
     email: "mamicaboutique@gmail.com",
-    // Configure real WhatsApp number via environment variable before launch.
-    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "",
+    phoneDisplay: "+44 7344 106030",
+    phoneHref: "tel:+447344106030",
+    whatsappNumber: "447344106030",
   },
   freeUkShippingThreshold: 50,
   dispatchEstimate: "2–4 working days",

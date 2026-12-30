@@ -1,4 +1,4 @@
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail, MessageCircle, Phone } from "lucide-react";
 import { STORE_CONFIG, getWhatsAppUrl } from "@/config/store";
 import { Breadcrumbs } from "@/components/shop/Breadcrumbs";
 import { ContactForm } from "@/components/info/ContactForm";
@@ -56,7 +56,21 @@ export default function ContactPage() {
             </a>
           </div>
 
-          <div className="border border-[#ece7db] p-7 space-y-3 text-sm text-[#474b43]">
+          <div className="border border-[#ece7db] p-7 space-y-4 text-sm text-[#474b43]">
+            <div className="flex items-start gap-3">
+              <Phone className="w-4 h-4 text-[#806230] mt-1 shrink-0" />
+              <div>
+                <p className="text-xs uppercase tracking-[0.14em] text-[#806230]">
+                  Phone / WhatsApp
+                </p>
+                <a
+                  href={STORE_CONFIG.contact.phoneHref}
+                  className="text-[#0b4c25] hover:underline"
+                >
+                  {STORE_CONFIG.contact.phoneDisplay}
+                </a>
+              </div>
+            </div>
             <div className="flex items-start gap-3">
               <Mail className="w-4 h-4 text-[#806230] mt-1 shrink-0" />
               <div>

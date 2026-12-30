@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail, MessageCircle, Phone } from "lucide-react";
 import { STORE_CONFIG, getWhatsAppUrl } from "@/config/store";
 import { CATEGORIES } from "@/data/categories";
 
@@ -109,7 +109,16 @@ export function Footer() {
                   className="inline-flex items-center gap-2.5 hover:text-[#ebd09d] transition-colors"
                 >
                   <MessageCircle className="w-4 h-4 text-[#25d366] shrink-0" />
-                  <span>Chat on WhatsApp</span>
+                  <span>WhatsApp: {STORE_CONFIG.contact.phoneDisplay}</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href={STORE_CONFIG.contact.phoneHref}
+                  className="inline-flex items-center gap-2.5 hover:text-[#ebd09d] transition-colors"
+                >
+                  <Phone className="w-4 h-4 text-[#d7b578] shrink-0" />
+                  <span>{STORE_CONFIG.contact.phoneDisplay}</span>
                 </a>
               </li>
               <li>

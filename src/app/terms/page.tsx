@@ -312,6 +312,15 @@ export default function TermsPage() {
           </p>
           <p className="font-medium text-[#16201a]">Mamica Boutique</p>
           <p>
+            Phone / WhatsApp:{" "}
+            <a
+              href={STORE_CONFIG.contact.phoneHref}
+              className="underline text-[#0b4c25]"
+            >
+              {STORE_CONFIG.contact.phoneDisplay}
+            </a>
+          </p>
+          <p>
             Email:{" "}
             <a
               href={`mailto:${STORE_CONFIG.contact.email}`}
