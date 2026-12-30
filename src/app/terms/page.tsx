@@ -130,9 +130,7 @@ export default function TermsPage() {
           </p>
           <p>
             This policy does not affect customers&rsquo; statutory rights under UK consumer
-            protection laws. Customers generally have the right to cancel eligible online
-            purchases within 14 days of receiving their order and have a further 14 days
-            to return the products. Eligible refunds will be processed within the
+            protection laws. Eligible refunds will be processed within the
             applicable statutory timeframe, including the original standard delivery
             charge where required. Customers may be responsible for return shipping costs
             for change-of-mind returns where this has been disclosed before purchase.

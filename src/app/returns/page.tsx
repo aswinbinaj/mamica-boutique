@@ -48,11 +48,6 @@ export default function ReturnsPage() {
             protection laws.
           </p>
           <p>
-            Customers generally have the right to cancel eligible online purchases within
-            14 days of receiving their order and have a further 14 days to return the
-            products.
-          </p>
-          <p>
             Eligible refunds will be processed within the applicable statutory timeframe,
             including the original standard delivery charge where required.
           </p>
